@@ -1,0 +1,9 @@
+target/
+.embuild/
+sdkconfig
+sdkconfig.old
+.DS_Store
+dist/
+.superpowers/
+__pycache__/
+.hallmark/

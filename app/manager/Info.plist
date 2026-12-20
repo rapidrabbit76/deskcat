@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key><string>dev.yslee.deskcat</string>
+    <key>CFBundleExecutable</key><string>DeskCat</string>
+    <key>CFBundleName</key><string>DeskCat</string>
+    <key>CFBundleIconFile</key><string>DeskCat.icns</string>
+    <key>CFBundleDevelopmentRegion</key><string>ko</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>0.8.0</string>
+    <key>CFBundleVersion</key><string>11</string>
+    <key>NSAudioCaptureUsageDescription</key>
+    <string>Mac에서 재생되는 소리의 크기와 박자에 맞춰 DeskCat의 눈을 움직입니다. 소리를 저장하지 않습니다.</string>
+    <key>LSUIElement</key><true/>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>주변 DeskCat을 찾아 페어링하고 눈 모양과 화면을 조절합니다.</string>
+    <key>NSBluetoothPeripheralUsageDescription</key>
+    <string>주변 DeskCat을 찾아 페어링하고 눈 모양과 화면을 조절합니다.</string>
+</dict>
+</plist>

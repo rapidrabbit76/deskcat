@@ -1,0 +1,1 @@
+{"name":"deskcat-events","private":true,"type":"module","exports":{"./server":"./server.js"}}

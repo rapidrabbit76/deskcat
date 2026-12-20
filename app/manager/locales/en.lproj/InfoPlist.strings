@@ -1,0 +1,3 @@
+"NSAudioCaptureUsageDescription" = "DeskCat moves its eyes to the volume and beat of audio playing on your Mac. No audio is saved.";
+"NSBluetoothAlwaysUsageDescription" = "DeskCat uses Bluetooth to find and pair with nearby DeskCat devices and adjust their eye shape and display.";
+"NSBluetoothPeripheralUsageDescription" = "DeskCat uses Bluetooth to find and pair with nearby DeskCat devices and adjust their eye shape and display.";

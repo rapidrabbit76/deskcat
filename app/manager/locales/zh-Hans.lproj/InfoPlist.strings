@@ -1,0 +1,3 @@
+"NSAudioCaptureUsageDescription" = "DeskCat 的眼睛会随 Mac 播放的声音大小和节拍而动。不会保存音频。";
+"NSBluetoothAlwaysUsageDescription" = "查找附近的 DeskCat 并与其配对，以调整眼睛形状和屏幕显示。";
+"NSBluetoothPeripheralUsageDescription" = "查找附近的 DeskCat 并与其配对，以调整眼睛形状和屏幕显示。";

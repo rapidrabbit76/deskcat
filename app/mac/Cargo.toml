@@ -1,0 +1,13 @@
+[package]
+name = "deskcat"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+deskcat-core = { path = "../../shared" }
+anyhow = "1"
+btleplug = "0.13.5"
+futures-util = "0.3"
+tokio = {version="1", features=["macros", "rt-multi-thread", "time", "signal"]}
+uuid = "1"
+serialport = {version="4.10",default-features=false}

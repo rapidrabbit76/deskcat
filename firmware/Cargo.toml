@@ -1,0 +1,25 @@
+[package]
+name = "deskcat-fw"
+version = "0.1.0"
+edition = "2024"
+build = "build.rs"
+
+[features]
+flip = []
+
+[profile.release]
+opt-level = 2
+debug = 1
+
+[dependencies]
+deskcat-core = { path = "../shared" }
+esp-idf-svc = "=0.53.0"
+esp32-nimble = "=0.13.0"
+anyhow = "1"
+
+[build-dependencies]
+embuild = "0.33"
+
+[package.metadata.esp-idf-sys]
+esp_idf_version = "v5.4.4"
+esp_idf_tools_install_dir = "global"

@@ -1,0 +1,6 @@
+#!/bin/sh
+case "$1" in claude|codex) agent="$1 "; shift ;; *) agent='' ;; esac
+case "$1" in start|tool|done|error|failed|ask) ;; *) exit 0 ;; esac
+socket="$HOME/Library/Application Support/DeskCat/hooks/events.sock"
+[ -S "$socket" ] || exit 0
+printf '%s%s\n' "$agent" "$1" | /usr/bin/nc -U -w 1 "$socket" >/dev/null 2>&1 || :

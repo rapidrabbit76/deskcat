@@ -1,0 +1,295 @@
+DeskCat 관리 창 열기	Open DeskCat Manager	DeskCatの管理画面を開く	打开 DeskCat 管理窗口	開啟 DeskCat 管理視窗
+DeskCat 종료	Quit DeskCat	DeskCatを終了	退出 DeskCat	結束 DeskCat
+통통	Bounce	ぴょんぴょん	蹦蹦跳跳	蹦蹦跳跳
+댄스	Dance	ダンス	跳舞	跳舞
+끄덕끄덕	Nod	うなずく	点头	點頭
+도리도리	Shake head	首を振る	摇头	搖頭
+빼꼼	Peek	ちらり	探头	探頭
+갸우뚱	Head tilt	首をかしげる	歪头	歪頭
+수줍음	Shy	照れる	害羞	害羞
+두근두근	Love	ドキドキ	心动	心動
+반짝반짝	Sparkle	キラキラ	闪闪发光	閃閃發光
+꾸벅꾸벅	Doze off	うとうと	打瞌睡	打瞌睡
+시무룩	Sad	しょんぼり	沮丧	沮喪
+깔깔	Giggle	ケラケラ	咯咯笑	咯咯笑
+밝기	Brightness	明るさ	亮度	亮度
+좌우	Horizontal offset	左右の位置	水平偏移	水平偏移
+눈 크기	Eye size	目のサイズ	眼睛大小	眼睛大小
+무관심 시간	Idle time	待ち時間	空闲时间	閒置時間
+끄기	Off	オフ	关闭	關閉
+분	min	分	分钟	分鐘
+초	sec	秒	秒	秒
+Bluetooth 초기화 시간 초과	Bluetooth initialization timed out	Bluetoothの初期化がタイムアウトしました	蓝牙初始化超时	藍牙初始化逾時
+로그인 항목을 변경할 수 없습니다.	Could not change the login item.	ログイン項目を変更できません。	无法更改登录项。	無法更改登入項目。
+연결 해제 시간 초과	Disconnect timed out	切断がタイムアウトしました	断开连接超时	中斷連線逾時
+기기가 근처에 있는지 확인하세요.	Make sure the device is nearby.	デバイスが近くにあるか確認してください。	请确认设备就在附近。	請確認裝置就在附近。
+기기 연결 시간 초과	Connection timed out	接続がタイムアウトしました	连接设备超时	連接裝置逾時
+Bluetooth 페어링을 확인하세요.	Check Bluetooth pairing.	Bluetoothのペアリングを確認してください。	请检查蓝牙配对状态。	請檢查藍牙配對狀態。
+지원하지 않는 설정 형식입니다.	Unsupported settings format.	対応していない設定形式です。	不支持此设置格式。	不支援此設定格式。
+페어링 시간 초과	Pairing timed out	ペアリングがタイムアウトしました	配对超时	配對逾時
+연결이 끊어졌습니다.	Connection lost.	接続が切れました。	连接已断开。	連線已中斷。
+설정 형식 오류	Invalid settings format	設定形式が無効です	设置格式错误	設定格式錯誤
+Mac의 Bluetooth 권한과 전원을 확인하세요.	Check that Bluetooth is on and DeskCat has permission to use it.	MacのBluetoothがオンで、DeskCatに使用が許可されているか確認してください。	请确认 Mac 已打开蓝牙并允许 DeskCat 使用蓝牙。	請確認 Mac 已開啟藍牙並允許 DeskCat 使用藍牙。
+연결이 끊어졌습니다. 기기를 다시 선택하세요.	Connection lost. Select the device again.	接続が切れました。デバイスを選び直してください。	连接已断开。请重新选择设备。	連線已中斷。請重新選擇裝置。
+Bluetooth 연결을 확인하세요.	Check your Bluetooth connection.	Bluetooth接続を確認してください。	请检查蓝牙连接。	請檢查藍牙連線。
+응답 시간 초과	Response timed out	応答がタイムアウトしました	等待响应超时	等待回應逾時
+목록 읽기 실패	Could not read device list	デバイス一覧を読み込めません	无法读取设备列表	無法讀取裝置列表
+목록 저장 실패	Could not save device list	デバイス一覧を保存できません	无法保存设备列表	無法儲存裝置列表
+기기 목록을 저장할 수 없습니다.	Could not save the device list.	デバイス一覧を保存できません。	无法保存设备列表。	無法儲存裝置列表。
+명령을 보내지 못했습니다. 다시 시도하세요.	Could not send command. Try again.	コマンドを送信できませんでした。もう一度お試しください。	无法发送命令。请重试。	無法傳送指令。請再試一次。
+DeskCat 특성이 없습니다. 펌웨어를 업데이트하세요.	DeskCat Bluetooth characteristic missing. Update the firmware.	DeskCatのBluetooth特性が見つかりません。ファームウェアを更新してください。	找不到 DeskCat 蓝牙特征。请更新固件。	找不到 DeskCat 藍牙特徵。請更新韌體。
+기기 목록 형식 오류	Invalid device list format	デバイス一覧の形式が無効です	设备列表格式错误	裝置列表格式錯誤
+코딩 연동을 시작할 수 없습니다	Could not start coding integration	コーディング連携を開始できません	无法启动编程集成	無法啟動程式開發整合
+앱의 연동 설치 파일을 찾지 못했습니다.	Integration installer missing from the app.	連携用のインストーラがアプリ内に見つかりません。	应用中缺少集成安装文件。	App 中缺少整合安裝檔。
+연동 설정 저장 실패	Could not save integration settings	連携設定を保存できません	无法保存集成设置	無法儲存整合設定
+심볼릭 링크 확인 필요	Check symbolic link	シンボリックリンクを確認してください	请检查符号链接	請檢查符號連結
+직접 수정한 파일 확인 필요	Check manually edited file	手動で編集したファイルを確認してください	请检查手动修改的文件	請檢查手動修改的檔案
+설정이 바뀌었습니다. 다시 실행하세요.	Settings changed. Run again.	設定が変更されました。再実行してください。	设置已更改。请重新运行。	設定已變更。請重新執行。
+음악 반응에는 macOS 14.2 이상이 필요합니다.	Music reactions require macOS 14.2 or later.	音楽への反応にはmacOS 14.2以降が必要です。	音乐互动需要 macOS 14.2 或更高版本。	音樂互動需要 macOS 14.2 或以上版本。
+시스템 오디오를 열지 못했습니다	Could not access system audio	システムオーディオにアクセスできません	无法访问系统音频	無法取用系統音訊
+시스템 설정 → 개인정보 보호 및 보안 → 화면 및 시스템 오디오 녹음에서 DeskCat을 허용하세요.	Allow DeskCat in System Settings → Privacy & Security → Screen & System Audio Recording.	システム設定 → プライバシーとセキュリティ → 画面収録とシステムオーディオ録音でDeskCatを許可してください。	请在“系统设置 → 隐私与安全性 → 屏幕与系统录音”中允许 DeskCat。	請在「系統設定 → 隱私權與安全性 → 螢幕與系統錄音」中允許 DeskCat。
+연결 중…	Connecting…	接続中…	正在连接…	正在連線…
+페어링 중…	Pairing…	ペアリング中…	正在配对…	正在配對…
+검색 중…	Scanning…	検索中…	正在搜索…	正在搜尋…
+연결 해제 중…	Disconnecting…	切断中…	正在断开…	正在中斷連線…
+페어링	Pair	ペアリング	配对	配對
+연결됨	Connected	接続済み	已连接	已連線
+연결	Connect	接続	连接	連線
+내 기기	My devices	自分のデバイス	我的设备	我的裝置
+저장된 기기가 없습니다.	No saved devices.	保存済みのデバイスはありません。	没有已保存的设备。	沒有已儲存的裝置。
+주변 기기	Nearby devices	近くのデバイス	附近的设备	附近的裝置
+찾는 중…	Searching…	検索中…	正在查找…	正在尋找…
+새 기기가 없습니다.	No new devices found.	新しいデバイスはありません。	未发现新设备。	找不到新裝置。
+기기 다시 찾기	Scan again	再検索	重新搜索	重新搜尋
+수면 중	Asleep	スリープ中	睡眠中	睡眠中
+웃는 중	Smiling	にっこり	微笑中	微笑中
+윙크	Wink	ウインク	眨眼	眨眼
+깜짝!	Surprised!	びっくり！	吓一跳！	嚇一跳！
+어질어질	Dizzy	くらくら	晕乎乎	暈乎乎
+놀아 주세요!	Play with me!	遊んで！	陪我玩吧！	陪我玩吧！
+바라보는 중	Watching	見つめています	注视中	注視中
+자율 동작 중	Moving freely	自由に動いています	自由活动中	自由活動中
+타원	Oval	楕円	椭圆	橢圓
+동그라미	Round	丸	圆形	圓形
+네모	Square	四角	方形	方形
+고양이	Cat	猫	猫眼	貓眼
+픽셀	Pixel	ピクセル	像素	像素
+하트	Heart	ハート	爱心	愛心
+별	Star	星	星星	星星
+다이아	Diamond	ダイヤ	菱形	菱形
+반달	Half moon	半月	半月	半月
+가로형	Wide	横長	横向	橫向
+표정	Expressions	表情	表情	表情
+웃기	Smile	笑う	微笑	微笑
+놀라기	Surprise	驚く	惊讶	驚訝
+기본	Default	デフォルト	默认	預設
+모션 닫기	Hide motions	動きを閉じる	收起动作	收合動作
+모션 12개	12 motions	12種類の動き	12 个动作	12 個動作
+눈 색상	Eye color	目の色	眼睛颜色	眼睛顏色
+팔레트	Palette	パレット	调色板	調色盤
+기본색 복원	Reset color	標準色に戻す	恢复默认颜色	還原預設顏色
+눈 색상을 바꾸려면 기기 펌웨어를 업데이트하세요.	Update the firmware to change eye color.	目の色を変えるにはファームウェアを更新してください。	请更新设备固件以更改眼睛颜色。	請更新裝置韌體以更改眼睛顏色。
+자동 조르기 꺼짐	Play requests off	自動のおねだりはオフです	已关闭自动邀玩	已關閉自動邀玩
+먼저 놀아 달라고 조르기	Ask to play	遊びのおねだり	主动邀请玩耍	主動邀請玩耍
+미리 보기	Preview	プレビュー	预览	預覽
+깨우기	Wake	起こす	唤醒	喚醒
+재우기	Sleep	寝かせる	睡眠	睡眠
+연결 해제	Disconnect	切断	断开连接	中斷連線
+눈 모양	Eye shape	目の形	眼睛形状	眼睛形狀
+깨우기를 누르면 다시 움직입니다.	Select Wake to resume movement.	「起こす」を押すとまた動きます。	点按“唤醒”即可恢复活动。	按一下「喚醒」即可恢復活動。
+가운데 버튼을 1초 누르면 눈 모양이 바뀝니다.	Hold the center button for 1 second to change eye shape.	中央ボタンを1秒間押すと目の形が変わります。	按住中间按钮 1 秒即可更改眼睛形状。	按住中間按鈕 1 秒即可更改眼睛形狀。
+목록에서 삭제	Remove from list	一覧から削除	从列表中移除	從列表移除
+첫 DeskCat 연결하기	Connect your first DeskCat	初めてのDeskCatを接続	连接第一台 DeskCat	連接第一台 DeskCat
+기기를 선택하세요	Select a device	デバイスを選択	选择设备	選擇裝置
+Mac에 Bluetooth 페어링 요청이 뜨면 승인하세요.	Accept the Bluetooth pairing request on your Mac.	MacにBluetoothペアリングの要求が表示されたら承認してください。	请接受 Mac 上的蓝牙配对请求。	請接受 Mac 上的藍牙配對要求。
+USB 전원을 연결하고 Bluetooth를 허용하세요.	Connect USB power and allow Bluetooth access.	USB電源を接続し、Bluetoothの使用を許可してください。	请接通 USB 电源并允许访问蓝牙。	請接上 USB 電源並允許取用藍牙。
+내 기기에서 선택하면 한 대씩 연결됩니다.	Select one device at a time in My devices.	「自分のデバイス」から1台ずつ接続できます。	在“我的设备”中一次可选择一台设备连接。	在「我的裝置」中一次可選擇一台裝置連線。
+기기 목록을 열어 연결할 DeskCat을 선택하세요.	Open the device list and choose a DeskCat to connect.	デバイス一覧から接続するDeskCatを選んでください。	打开设备列表，选择要连接的 DeskCat。	開啟裝置列表，選擇要連接的 DeskCat。
+새 기기는 왼쪽 주변 기기에서 페어링하세요.	Pair a new device under Nearby devices on the left.	左側の「近くのデバイス」で新しいデバイスをペアリングしてください。	在左侧的“附近的设备”中配对新设备。	在左側的「附近的裝置」中配對新裝置。
+다시 연결	Reconnect	再接続	重新连接	重新連線
+기기 목록 열기	Show devices	デバイス一覧を開く	打开设备列表	開啟裝置列表
+기기 목록 닫기	Hide devices	デバイス一覧を閉じる	关闭设备列表	關閉裝置列表
+기기 설정	Device settings	デバイス設定	设备设置	裝置設定
+연동	Integrations	連携	集成	整合
+추천 색상	Suggested colors	おすすめの色	推荐颜色	推薦顏色
+취소	Cancel	キャンセル	取消	取消
+적용	Apply	適用	应用	套用
+RGB 값은 0~255 사이로 입력하세요.	Enter RGB values from 0 to 255.	RGB値は0〜255で入力してください。	请输入 0 到 255 之间的 RGB 值。	請輸入 0 到 255 之間的 RGB 值。
+테마: 시스템	Theme: System	テーマ：システム	主题：跟随系统	主題：跟隨系統
+테마: 다크	Theme: Dark	テーマ：ダーク	主题：深色	主題：深色
+테마: 라이트	Theme: Light	テーマ：ライト	主题：浅色	主題：淺色
+약	About	約	约	約
+배터리 미확인	Battery unknown	バッテリー残量不明	电量未知	電量未知
+오디오 입력이 없습니다. 시스템 오디오 녹음 권한을 확인하고 다시 켜세요.	No audio input. Check system audio recording permission, then turn music reactions back on.	音声入力がありません。システムオーディオ録音の権限を確認し、音楽への反応をオンにし直してください。	没有音频输入。请检查系统录音权限，然后重新打开音乐互动。	沒有音訊輸入。請檢查系統錄音權限，然後重新開啟音樂互動。
+Mac 연동	Mac integrations	Mac連携	Mac 集成	Mac 整合
+기기 연결 후 반응합니다.	Connect a device to see reactions.	デバイスを接続すると反応します。	连接设备后即可看到反应。	連接裝置後即可看到反應。
+기기 반응 기능을 확인하지 못했습니다. 연결을 해제하고 다시 연결하세요.	Could not check supported reactions. Disconnect and reconnect the device.	対応する反応を確認できませんでした。デバイスを接続し直してください。	无法确认设备支持的反应。请断开后重新连接。	無法確認裝置支援的反應。請中斷後重新連線。
+음악과 잠금 연동 사용 가능 · 배터리 정보 대기 중	Music and lock reactions available · Waiting for battery data	音楽・ロック連携に対応 · バッテリー情報を取得中	支持音乐和锁屏联动 · 正在等待电量信息	支援音樂和鎖定連動 · 正在等待電量資訊
+배터리는 전압 기반 추정치입니다. USB 전원에서는 부정확할 수 있습니다.	Battery level is estimated from voltage and may be inaccurate on USB power.	残量は電圧から推定しています。USB給電中は正確でない場合があります。	电量根据电压估算，使用 USB 供电时可能不准确。	電量依電壓估算，使用 USB 供電時可能不準確。
+음악 반응	Music reactions	音楽への反応	音乐互动	音樂互動
+에이전트 작업 중	Agent working	エージェントが作業中	智能体工作中	代理程式執行中
+이퀄라이저	Equalizer	イコライザ	均衡器	等化器
+시스템 출력	System output	システム出力	系统输出	系統輸出
+연결 대기	Waiting to connect	接続待ち	等待连接	等待連線
+Mac 출력 전체에 반응합니다. 마이크 사용이나 원음 저장은 없습니다.	Reacts to all Mac audio. No microphone use or audio storage.	Macのすべての音に反応します。マイクの使用や音声の保存はしません。	对 Mac 播放的所有声音做出反应。不使用麦克风，也不保存音频。	對 Mac 播放的所有聲音做出反應。不使用麥克風，也不儲存音訊。
+감도	Sensitivity	感度	灵敏度	靈敏度
+반응 강도	Intensity	反応の強さ	反应强度	反應強度
+Mac 잠금 시 수면	Sleep when Mac locks	Macのロック時にスリープ	Mac 锁屏时睡眠	Mac 鎖定時睡眠
+코딩 에이전트	Coding agents	コーディングエージェント	编程智能体	程式開發代理程式
+확인 중…	Checking…	確認中…	正在检查…	正在檢查…
+새로고침	Refresh	更新	刷新	重新整理
+설치됨	Installed	インストール済み	已安装	已安裝
+제거	Remove	削除	移除	移除
+복구 필요	Repair needed	修復が必要	需要修复	需要修復
+복구	Repair	修復	修复	修復
+미설치	Not installed	未インストール	未安装	未安裝
+설치	Install	インストール	安装	安裝
+확인 필요	Needs attention	要確認	需要检查	需要檢查
+확인 중	Checking	確認中	正在检查	正在檢查
+표정 테스트	Test expression	表情をテスト	测试表情	測試表情
+깨어 있는 기기를 연결하세요.	Connect a device that is awake.	スリープしていないデバイスを接続してください。	请连接已唤醒的设备。	請連接已喚醒的裝置。
+수신 기록 없음	No events yet	受信履歴なし	暂无接收记录	尚無接收紀錄
+CLI 감지	CLI found	CLI検出済み	已检测到 CLI	已偵測到 CLI
+CLI 미감지	CLI not found	CLI未検出	未检测到 CLI	未偵測到 CLI
+설치 후 새 세션을 열어 주세요. Codex는 /hooks에서 DeskCat 명령을 확인하고 신뢰해야 합니다.	Start a new session after installation. In Codex, review and trust the DeskCat commands in /hooks.	インストール後に新しいセッションを開いてください。Codexでは /hooks でDeskCatのコマンドを確認し、信頼してください。	安装后请新开会话。在 Codex 中，请在 /hooks 中检查并信任 DeskCat 命令。	安裝後請開啟新工作階段。在 Codex 中，請在 /hooks 中檢查並信任 DeskCat 指令。
+홈	Home	ホーム	主页	首頁
+기기	Devices	デバイス	设备	裝置
+눈 꾸미기	Customize eyes	目のカスタマイズ	眼睛外观	眼睛外觀
+모션	Motions	動き	动作	動作
+음악	Music	音楽	音乐	音樂
+에이전트	Agents	エージェント	智能体	代理程式
+일반	General	一般	通用	一般
+권한 및 진단	Permissions	権限と診断	权限与诊断	權限與診斷
+앱 정보	About	このアプリについて	关于应用	關於此 App
+뒤로	Back	戻る	返回	返回
+앞으로	Forward	進む	前进	前進
+다음	Next	次へ	下一步	下一步
+시작하기	Get started	始める	开始使用	開始使用
+나중에 연결	Connect later	後で接続	稍后连接	稍後連線
+건너뛰기	Skip	スキップ	跳过	略過
+완료	Done	完了	完成	完成
+언어	Language	言語	语言	語言
+시스템 기본값	System default	システムに合わせる	跟随系统	跟隨系統
+테마	Theme	テーマ	主题	主題
+밝게	Light	ライト	浅色	淺色
+어둡게	Dark	ダーク	深色	深色
+DeskCat에 오신 것을 환영합니다	Welcome to DeskCat	DeskCatへようこそ	欢迎使用 DeskCat	歡迎使用 DeskCat
+사용할 언어를 선택하세요. 설정에서 언제든 바꿀 수 있습니다.	Choose a language. You can change it anytime in Settings.	言語を選んでください。後から設定で変更できます。	请选择语言。你可以随时在设置中更改。	請選擇語言。你可以隨時在設定中更改。
+기기를 찾고 눈을 제어하려면 Bluetooth 접근이 필요합니다.	DeskCat needs Bluetooth access to find devices and control their eyes.	デバイスを検出して目を操作するには、Bluetoothへのアクセスが必要です。	需要蓝牙权限才能查找设备并控制眼睛。	需要藍牙權限才能尋找裝置並控制眼睛。
+Bluetooth 허용 및 검색	Allow Bluetooth and scan	Bluetoothを許可して検索	允许蓝牙访问并搜索	允許取用藍牙並搜尋
+권한 확인 전	Not checked yet	未確認	尚未检查	尚未檢查
+허용됨	Allowed	許可済み	已允许	已允許
+접근 거부됨	Access denied	アクセス拒否	访问被拒绝	取用遭拒
+접근 제한됨	Access restricted	アクセス制限あり	访问受限	取用受限
+Bluetooth 꺼짐	Bluetooth off	Bluetoothがオフです	蓝牙已关闭	藍牙已關閉
+Bluetooth를 켠 뒤 다시 확인하세요.	Turn on Bluetooth and check again.	Bluetoothをオンにして再確認してください。	请打开蓝牙后重新检查。	請開啟藍牙後重新檢查。
+시스템 설정에서 DeskCat의 Bluetooth 접근을 허용하세요.	Allow DeskCat to use Bluetooth in System Settings.	システム設定でDeskCatにBluetoothの使用を許可してください。	请在系统设置中允许 DeskCat 使用蓝牙。	請在系統設定中允許 DeskCat 使用藍牙。
+이 Mac에서는 관리자가 Bluetooth 접근을 제한했습니다.	Your administrator has restricted Bluetooth access on this Mac.	このMacでは管理者がBluetoothへのアクセスを制限しています。	管理员已限制这台 Mac 的蓝牙访问权限。	管理者已限制這部 Mac 的藍牙取用權限。
+시스템 설정 열기	Open System Settings	システム設定を開く	打开系统设置	開啟系統設定
+다시 확인	Check again	再確認	重新检查	重新檢查
+연결할 기기를 선택하세요	Choose a device to connect	接続するデバイスを選択	选择要连接的设备	選擇要連接的裝置
+USB 전원을 연결하고 DeskCat을 가까이 두세요.	Connect USB power and keep DeskCat nearby.	USB電源を接続し、DeskCatを近くに置いてください。	请接通 USB 电源并将 DeskCat 放在附近。	請接上 USB 電源並將 DeskCat 放在附近。
+선택 사항	Optional	任意	可选	選用
+설정 확인	Review settings	設定の確認	检查设置	確認設定
+기기 없이 계속할 수 있습니다.	You can continue without a device.	デバイスがなくても続行できます。	没有设备也可以继续。	沒有裝置也可以繼續。
+연결 안 됨	Not connected	未接続	未连接	未連線
+최근 활동	Recent activity	最近のアクティビティ	最近活动	最近的活動
+기기와 연동에서 발생한 최근 활동이 여기에 표시됩니다.	Recent device and integration activity will appear here.	デバイスと連携機能の最近の履歴がここに表示されます。	这里会显示设备和集成的最近活动。	這裡會顯示裝置與整合功能的近期活動。
+첫 설정 다시 시작	Restart setup	初期設定をやり直す	重新开始初始设置	重新開始初始設定
+기기 관리	Manage devices	デバイス管理	管理设备	管理裝置
+기기 찾기	Find devices	デバイスを検索	查找设备	尋找裝置
+기기를 연결하면 사용할 수 있습니다.	Connect a device to use this feature.	デバイスを接続すると使えます。	连接设备后即可使用。	連接裝置後即可使用。
+기기 연결됨	Device connected	デバイス接続済み	设备已连接	裝置已連線
+기기 연결 끊김	Device disconnected	デバイス切断	设备已断开	裝置已中斷連線
+마지막 기기 자동 연결	Auto-connect to last device	前回のデバイスに自動接続	自动连接上次的设备	自動連接上次的裝置
+연결이 끊기면 다시 시도	Reconnect if disconnected	切断時に再接続	断开后自动重连	斷線後自動重新連線
+다시 연결 시도 중	Reconnecting	再接続中	正在重新连接	正在重新連線
+로그인 시 자동 실행	Open at login	ログイン時に開く	登录时打开	登入時打開
+시작할 때 창 숨기기	Hide window at launch	起動時にウインドウを隠す	启动时隐藏窗口	啟動時隱藏視窗
+메뉴 막대에 유지	Keep in menu bar	メニューバーに常駐	保留在菜单栏	保留在選單列
+다음 실행부터 적용됩니다.	Takes effect at next launch.	次回の起動時に適用されます。	下次启动时生效。	下次啟動時生效。
+시스템 승인 대기 중	Awaiting system approval	システムの承認待ち	等待系统批准	等待系統核准
+지원되지 않음	Unsupported	非対応	不支持	不支援
+시스템 오디오	System audio	システムオーディオ	系统音频	系統音訊
+음악을 켜면 macOS에서 시스템 오디오 녹음 권한을 요청할 수 있습니다.	When you enable music reactions, macOS may ask for permission to record system audio.	音楽への反応をオンにすると、macOSがシステムオーディオ録音の許可を求める場合があります。	打开音乐互动时，macOS 可能会请求系统录音权限。	開啟音樂互動時，macOS 可能會要求系統錄音權限。
+기기 연결 대기	Waiting for device	デバイスの接続待ち	等待设备连接	等待裝置連線
+입력 확인 중	Checking input	入力を確認中	正在检查输入	正在檢查輸入
+입력 확인됨	Input detected	入力を検出	已检测到输入	已偵測到輸入
+무음	Silent	無音	静音	靜音
+입력 미확인	No input detected	入力未検出	未检测到输入	未偵測到輸入
+반응 모드	Reaction mode	反応モード	反应模式	反應模式
+리듬 모션	Move to the beat	リズムに合わせて動く	跟随节拍	跟隨節拍
+음악 우선	Prioritize music	音楽を優先	音乐优先	音樂優先
+음악을 우선하면 작업 중에도 소리에 반응합니다.	Prioritize music to keep reacting to sound while agents work.	音楽を優先すると、エージェントの作業中も音に反応します。	开启音乐优先后，即使智能体正在工作，设备也会对声音做出反应。	開啟音樂優先後，即使代理程式正在執行，裝置也會對聲音做出反應。
+눈 프리셋	Eye presets	目のプリセット	眼睛预设	眼睛預設組
+현재 설정 저장	Save current settings	現在の設定を保存	保存当前设置	儲存目前設定
+저장됨	Saved	保存済み	已保存	已儲存
+저장한 프리셋 없음	No saved presets	保存済みのプリセットなし	没有已保存的预设	沒有已儲存的預設組
+자율 행동	Automatic behavior	自動動作	自主行为	自主行為
+깜빡임 주기와 행동 강도는 기기가 자동으로 조절합니다.	The device automatically adjusts blink rate and movement intensity.	まばたきの間隔と動きの強さはデバイスが自動調整します。	设备会自动调整眨眼频率和动作幅度。	裝置會自動調整眨眼頻率與動作幅度。
+이벤트별 반응	Reactions by event	イベント別の反応	事件反应	事件反應
+작업 시작	Task started	作業開始	任务开始	工作開始
+도구 실행	Tool run	ツール実行	运行工具	執行工具
+승인 요청	Approval request	承認リクエスト	请求批准	要求核准
+작업 완료	Task completed	作業完了	任务完成	工作完成
+도구 오류	Tool error	ツールエラー	工具错误	工具錯誤
+작업 실패	Task failed	作業失敗	任务失败	工作失敗
+사용 중	Active	使用中	使用中	使用中
+연동 관리	Manage integrations	連携の管理	管理集成	管理整合
+선택한 에이전트의 설치와 반응을 관리합니다.	Manage installation and reactions for the selected agent.	選択したエージェントのインストールと反応を管理します。	管理所选智能体的安装和反应。	管理所選代理程式的安裝與反應。
+설치된 연동만 작업 신호를 보냅니다.	Only installed integrations send task events.	インストール済みの連携だけが作業イベントを送信します。	只有已安装的集成才会发送任务事件。	只有已安裝的整合功能才會傳送工作事件。
+반응 켜기	Enable reactions	反応をオンにする	开启反应	開啟反應
+최근 수신	Last received	最終受信	上次接收	上次接收
+초 전	sec ago	秒前	秒前	秒前
+연동을 설치한 뒤 새 세션을 시작하세요.	Start a new session after installing the integration.	連携をインストールしたら新しいセッションを開始してください。	安装集成后请启动新会话。	安裝整合功能後請開啟新工作階段。
+Codex에서 /hooks 명령으로 DeskCat 훅을 검토하고 신뢰하세요.	In Codex, use /hooks to review and trust the DeskCat hooks.	Codexで /hooks を使い、DeskCatのフックを確認して信頼してください。	在 Codex 中使用 /hooks 检查并信任 DeskCat 钩子。	在 Codex 中使用 /hooks 檢查並信任 DeskCat 掛鉤。
+설정 초기화	Reset settings	設定をリセット	重置设置	重置設定
+환경설정만 초기화할까요? 기기와 설치한 연동은 유지됩니다.	Reset preferences? Devices and installed integrations will be kept.	環境設定をリセットしますか？デバイスとインストール済みの連携は残ります。	要重置偏好设置吗？设备和已安装的集成会保留。	要重置偏好設定嗎？裝置與已安裝的整合功能會保留。
+초기화	Reset	リセット	重置	重置
+진단 복사	Copy diagnostics	診断情報をコピー	复制诊断信息	拷貝診斷資訊
+복사됨	Copied	コピーしました	已复制	已拷貝
+진단에는 기기 이름과 식별자가 포함되지 않습니다.	Diagnostics exclude device names and IDs.	診断情報にデバイス名と識別子は含まれません。	诊断信息不包含设备名称或标识符。	診斷資訊不包含裝置名稱或識別碼。
+펌웨어 기능	Firmware features	ファームウェアの機能	固件功能	韌體功能
+연결 필요	Connection required	接続が必要	需要连接	需要連線
+기본 제어	Basic controls	基本操作	基本控制	基本控制
+앱 버전	App version	アプリのバージョン	应用版本	App 版本
+저장된 설정을 읽지 못했습니다. 원본 파일을 확인하세요.	Could not read saved settings. Check the original file.	保存した設定を読み込めません。元のファイルを確認してください。	无法读取已保存的设置。请检查原始文件。	無法讀取已儲存的設定。請檢查原始檔案。
+설정을 저장하지 못했습니다.	Could not save settings.	設定を保存できませんでした。	无法保存设置。	無法儲存設定。
+메뉴 막대를 사용할 수 없습니다.	Menu bar unavailable.	メニューバーを使用できません。	菜单栏不可用。	無法使用選單列。
+등록된 기기	Saved devices	登録済みデバイス	已保存的设备	已儲存的裝置
+음악 반응 끄기	Turn off music reactions	音楽への反応をオフにする	关闭音乐互动	關閉音樂互動
+음악 반응 켜기	Turn on music reactions	音楽への反応をオンにする	打开音乐互动	開啟音樂互動
+연결 상태	Connection status	接続状態	连接状态	連線狀態
+연결 해제됨	Disconnected	切断済み	已断开	已中斷連線
+잠금 연동	Lock sync	ロック連携	锁屏联动	鎖定連動
+지역 및 언어	Region & language	地域と言語	地区与语言	地區與語言
+시작 및 종료	Startup & quit	起動と終了	启动与退出	啟動與結束
+기기 연결	Device connection	デバイス接続	设备连接	裝置連線
+리듬	Rhythm	リズム	节奏	節奏
+권한이 필요합니다.	Permission required.	許可が必要です。	需要授权。	需要授權。
+설정 파일 위치 열기	Show settings in Finder	設定ファイルをFinderで表示	在访达中显示设置文件	在 Finder 中顯示設定檔
+원래 눈 색상 유지	Keep original eye color	元の目の色を使う	保留原始眼睛颜色	保留原始眼睛顏色
+에이전트 색상	Agent color	エージェントの色	智能体颜色	代理程式顏色
+연동을 사용하려면 기기를 연결하세요.	Connect a device to use integrations.	連携を使うにはデバイスを接続してください。	请连接设备以使用集成。	請連接裝置以使用整合功能。
+기본값	Default	デフォルト	默认值	預設值
+저장	Save	保存	保存	儲存
+불러오기	Load	読み込む	载入	載入
+미리보기	Preview	プレビュー	预览	預覽
+필요한 권한만 요청합니다.	DeskCat only requests the permissions it needs.	必要な権限だけを求めます。	只请求必要的权限。	只要求必要的權限。
+연동 설치	Install integration	連携をインストール	安装集成	安裝整合功能
+알림과 통화를 포함한 Mac의 모든 소리에 반응합니다. 오디오는 저장하지 않습니다.	Reacts to all Mac audio, including notifications and calls. No audio is saved.	通知や通話を含むMacのすべての音に反応します。音声は保存しません。	对 Mac 上的所有声音做出反应，包括通知和通话。不会保存音频。	對 Mac 上的所有聲音做出反應，包括通知與通話。不會儲存音訊。
+언어 및 모양	Language & appearance	言語と外観	语言与外观	語言與外觀
+시작 옵션	Startup options	起動オプション	启动选项	啟動選項
+자동 연결	Auto-connect	自動接続	自动连接	自動連線
+이전	Previous	前へ	上一步	上一步
+권한 확인	Check permissions	権限を確認	检查权限	檢查權限
+일시 정지	Pause	一時停止	暂停	暫停
+배터리	Battery	バッテリー	电池	電池
+새 세션 필요	New session required	新しいセッションが必要	需要新会话	需要新工作階段
+닫기	Close	閉じる	关闭	關閉
+시스템 설정	System Settings	システム設定	系统设置	系統設定
+설정	Settings	設定	设置	設定
+기본 눈 색상 유지	Keep default eye color	標準の目の色を使う	保留默认眼睛颜色	保留預設眼睛顏色
+다시 시도	Retry	再試行	重试	重試
+꺼짐	Off	オフ	关闭	關閉
+켜짐	On	オン	开启	開啟

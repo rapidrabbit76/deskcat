@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeskCat | A little cat for your desk</title>
+  <meta name="description" content="Design a 3D-printable desk cat that reacts to music, touch and coding. Customize the colors and download a 3MF project.">
+  <meta property="og:title" content="DeskCat | A little cat for your desk">
+  <meta property="og:description" content="Choose a coat, try expressions and download your own DeskCat 3MF.">
+  <meta property="og:image" content="https://rapidrabbit76.github.io/deskcat/assets/share.jpg">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="languages.js" defer></script>
+  <script src="fflate.js" defer></script>
+  <script src="site.js" defer></script>
+  <script src="studio.js" defer></script>
+  <script src="motion.js" defer></script>
+</head>
+<body class="boltty" id="top">
+  <header><div class="wrap bar">
+    <a class="brand" href="#top"><img src="assets/icon.png" width="38" height="38" alt="">DeskCat</a>
+    <nav data-label="navigation" aria-label="Navigation"><a href="#reactions" data-t="reactions">Reactions</a><a href="#mac" data-t="mac">Mac app</a><a href="#build" data-t="guide">Build guide</a></nav>
+    <select id="language" hidden aria-label="Language" data-label="language"><option value="auto" data-t="auto">Auto</option><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option></select>
+    <button class="icon" id="theme" hidden aria-label="Switch theme" data-label="theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17Z" fill="currentColor"/></svg></button>
+  </div></header>
+  <main>
+    <section class="opening wrap">
+      <div class="opening-copy"><h1 data-t="headline">A little cat for your desk.</h1>
+        <p data-t="intro">Watch its eyes dance to music and smile when your code finishes.</p>
+        <a class="primary" href="#studio" data-t="design">Design your cat</a>
+      </div>
+      <button id="pet" aria-label="Pet DeskCat" data-label="pet"><img width="1024" height="1024" src="assets/deskcat.webp" alt="DeskCat" fetchpriority="high"><img id="gaze" class="face" src="assets/idle-still.webp" alt="" width="280" height="240"></button>
+    </section>
+    <section class="hero wrap" aria-labelledby="title" id="studio">
+      <div class="playground">
+        <div class="backtype" aria-hidden="true"></div>
+        <div class="cat"><img id="base" src="assets/deskcat.webp" alt="DeskCat" width="1024" height="1024">
+          <canvas id="coat" width="1024" height="1024" hidden aria-hidden="true"></canvas>
+          <img class="face" id="face" src="assets/idle-still.webp" width="280" height="240" alt="">
+          <svg width="0" height="0" aria-hidden="true" class="filters"><filter id="eye-ink" color-interpolation-filters="sRGB"><feColorMatrix id="tint" type="matrix"/></filter></svg>
+        </div>
+        <div class="choices" hidden role="group" aria-label="Expressions" data-label="expressions">
+          <button data-face="idle" data-t="idle" aria-pressed="true">Idle</button><button data-face="smile" data-t="smile" aria-pressed="false">Smile</button><button data-face="heart" data-t="heart" aria-pressed="false">Love</button><button data-face="equalizer" data-t="music" aria-pressed="false">Music</button><button data-face="shock" data-t="shock" aria-pressed="false">Zap</button>
+        </div>
+      </div>
+      <div class="intro"><h2 id="title" data-t="design">Design your cat</h2>
+        <p data-t="choose">Start with a palette, then make each color your own.</p>
+        <div id="editor" hidden>
+          <div class="line"><strong data-t="palette">Palette</strong><button id="reset" data-t="reset">Reset</button></div>
+          <div id="palettes" role="group" data-label="palette" aria-label="Palette"></div>
+          <div class="paints">
+            <label><input id="bodyColor" type="color" value="#f7f4ec"><span><span data-t="body">Body &amp; paws</span><small></small></span></label>
+            <label><input id="trimColor" type="color" value="#292930"><span><span data-t="trim">Ears &amp; trim</span><small></small></span></label>
+            <label><input id="eyeColor" type="color" value="#38e4ff"><span><span data-t="eyes">Eyes</span><small></small></span></label>
+          </div>
+          <div class="line"><strong data-t="material">Filament</strong><span id="finish"></span></div>
+          <div id="materials" role="group" data-label="material" aria-label="Filament">
+            <button data-material="basic" data-t="basic" aria-pressed="true">Basic</button><button data-material="matte" data-t="matte" aria-pressed="false">Matte</button><button data-material="petg" data-t="gloss" aria-pressed="false">Gloss</button>
+          </div>
+          <button class="primary" id="download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span data-t="download">Download 3MF</span></button>
+          <div id="result" role="status"></div>
+          <small class="hint" data-t="hint">Two colors for the X2D 0.4 mm nozzle. Set the eye color in the Mac app after printing.</small>
+        </div>
+        <noscript>Enable JavaScript to customize your cat. <a href="#build">Build guide</a></noscript>
+      </div>
+    </section>
+    <section class="reaction" id="reactions"><div class="wrap">
+      <h2 data-t="reactTitle">It’s all in the eyes.</h2>
+      <div class="strip">
+        <figure><button data-play="shock" data-label="connect" aria-label="When you connect"><img src="assets/shock-still.webp" alt="" width="280" height="240"></button><figcaption><h3 data-t="connect">When you connect</h3><span data-t="connectText">Two lightning bolts and a quick shiver greet your Mac.</span></figcaption></figure>
+        <figure><button data-play="equalizer" data-label="listen" aria-label="When music plays"><img src="assets/equalizer-still.webp" alt="" width="280" height="240"></button><figcaption><h3 data-t="listen">When music plays</h3><span data-t="listenText">Seven bars in each eye follow the bass, mids and highs.</span></figcaption></figure>
+        <figure><button data-play="smile" data-label="done" aria-label="When work finishes"><img src="assets/smile-still.webp" alt="" width="280" height="240"></button><figcaption><h3 data-t="done">When work finishes</h3><span data-t="doneText">A smile tells you Claude Code, OpenCode or Codex finished a task.</span></figcaption></figure>
+      </div>
+    </div></section>
+    <section class="wrap showcase" id="mac">
+      <div><h2 data-t="macTitle">Make it yours on Mac.</h2><p data-t="macText">Connect over Bluetooth on an Apple Silicon Mac. DeskCat stays in your menu bar when you close the window.</p>
+        <div id="views" hidden role="group" data-label="mac" aria-label="Mac app">
+          <button data-view="eyes-settings" data-t="custom" aria-pressed="true">Eyes</button><button data-view="motions" data-t="motion" aria-pressed="false">Motions</button><button data-view="agents-dark" data-t="agents" aria-pressed="false">Agents</button><button data-view="general" data-t="general" aria-pressed="false">Settings</button>
+        </div>
+        <p id="caption" aria-live="polite" data-t="eyes-settings">Pick one of ten eye shapes, adjust color and size, and save a preset for each cat.</p>
+      </div>
+      <img class="screen" id="screen" src="assets/eyes-settings.webp" alt="DeskCat" loading="lazy" width="1080" height="1170">
+    </section>
+    <section class="wrap build" id="build">
+      <h2 data-t="buildTitle">Bring one home.</h2>
+      <p data-t="buildText">Start with the board and USB power. Print the case and dock when you’re ready.</p>
+      <div class="instructions">
+        <details open><summary data-t="board">Get the board</summary><p><a href="https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.69">Waveshare ESP32-S3-Touch-LCD-1.69</a> <span data-t="boardText">Use the touch model and a USB-C data cable. A battery is optional.</span></p></details>
+        <details><summary data-t="install">Install the firmware and Mac app</summary><p><a href="https://github.com/rapidrabbit76/deskcat#install" data-t="instructions">Install guide</a> <span data-t="installText">Download the Mac app and firmware from the latest GitHub release. Check your board’s partition offset and size before flashing.</span></p></details>
+        <details><summary data-t="print">Print the case and dock</summary><p><span data-t="printText">Open the 3MF as a project in Bambu Studio. The four plates contain the face, back, buttons and rings, and paw dock. Filament 1 is for the body and paws, filament 2 for the ears, trim, buttons and rings. Check the printer and materials before slicing. Colors and finishes are approximate.</span> <a href="#studio" data-t="design">Design your cat</a></p></details>
+        <details><summary data-t="pair">Pair your cat</summary><p data-t="pairText">Choose a language, allow Bluetooth and select your cat. Music reactions require macOS 14.2 or later and permission to record system audio.</p></details>
+      </div>
+    </section>
+    <section class="wrap faq"><h2 data-t="faq">Questions?</h2>
+      <details><summary data-t="q1">Can I use it without a Mac?</summary><p data-t="a1">Yes. Once the firmware is installed, USB power is enough for blinking and looking around. Try touching the screen or shaking the cat.</p></details>
+      <details><summary data-t="q2">What if I code with music on?</summary><p data-t="a2">Music takes priority by default. When it stops, ongoing work shows again. You can change the priority in the app.</p></details>
+      <details><summary data-t="q3">Can it read my conversations?</summary><p data-t="a3">The integration sends event names like start, approval request and completion. Audio is analyzed on your Mac and never stored.</p></details>
+    </section>
+  </main>
+  <footer class="wrap"><a class="brand" href="#top"><img src="assets/icon.png" width="32" height="32" alt="">DeskCat</a><a href="#top" data-t="top">Back to top</a></footer>
+</body>
+</html>
